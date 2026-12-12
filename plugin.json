@@ -1,0 +1,33 @@
+{
+  "name": "night-design",
+  "version": "1.0.0",
+  "description": "Design work for Night Shift: seven task templates whose Done when is a rendered pass or fail, with screenshots in the morning digest.",
+  "author": {
+    "name": "Aotus"
+  },
+  "license": "MIT",
+  "skills": "skills",
+  "aotus": {
+    "apps": [
+      "ide",
+      "agent",
+      "cli"
+    ],
+    "minVersions": {
+      "ide": "1.3.10",
+      "agent": "1.1.8",
+      "cli": "1.1.10"
+    },
+    "categories": [
+      "Design",
+      "Night Shift"
+    ],
+    "icon": "icon.svg",
+    "nightTemplates": "night/templates.json"
+  },
+  "homepage": "https://github.com/AotusAI/night-design",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AotusAI/night-design.git"
+  }
+}

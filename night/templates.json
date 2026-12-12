@@ -1,0 +1,54 @@
+{
+  "v": 1,
+  "templates": [
+    {
+      "id": "a11y",
+      "label": "Fix accessibility across the app",
+      "prompt": "Fix the serious accessibility problems (contrast, missing labels and alt text, small tap targets, ARIA) on <routes>. Keep the look; use the design tokens.",
+      "doneWhen": "aotus design verify a11y --install-browser",
+      "group": "design"
+    },
+    {
+      "id": "tokens",
+      "label": "Apply token changes everywhere",
+      "prompt": "The design tokens changed in <tokens file or commit>. Replace the old hard-coded values with the tokens everywhere in <path>. Untouched areas must look the same.",
+      "doneWhen": "aotus design verify tokens --visual --install-browser",
+      "group": "design"
+    },
+    {
+      "id": "responsive",
+      "label": "Make these screens responsive",
+      "prompt": "Make <routes> work at 390, 768 and 1440 px wide: no horizontal scrolling, overlapping or clipped text. Keep the desktop layout as it is.",
+      "doneWhen": "aotus design verify responsive --install-browser",
+      "group": "design"
+    },
+    {
+      "id": "dark",
+      "label": "Add a dark theme",
+      "prompt": "Add a dark theme from the design tokens (aotus design theme generates the token values) that follows prefers-color-scheme, and apply it to <routes>. Text must keep its contrast in both themes.",
+      "doneWhen": "aotus design verify dark --install-browser",
+      "group": "design"
+    },
+    {
+      "id": "components",
+      "label": "Migrate to the design system",
+      "prompt": "In <path>, replace hand-built copies of design-system components with the real ones from <components folder>. Behavior and look must not change.",
+      "doneWhen": "aotus design verify components --visual --install-browser",
+      "group": "design"
+    },
+    {
+      "id": "rtl",
+      "label": "Right-to-left pass",
+      "prompt": "Make <routes> work right to left: logical CSS properties (margin-inline, inset-inline), mirrored icons where direction matters, no hard-coded left or right.",
+      "doneWhen": "aotus design verify rtl --install-browser",
+      "group": "design"
+    },
+    {
+      "id": "watch",
+      "label": "Watch for design regressions",
+      "prompt": "Check <routes> for serious design problems (accessibility, contrast, overflow, overlap, clipped text) and fix them. Add nothing new; if the pages are clean, change nothing.",
+      "doneWhen": "aotus design verify watch --install-browser",
+      "group": "design"
+    }
+  ]
+}
